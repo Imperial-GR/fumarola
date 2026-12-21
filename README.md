@@ -1,2 +1,2 @@
 # fumarola
-fumarola_site.html
+index.html
